@@ -5,3 +5,5 @@
 2. Primero, el codigo se encuentra en una sola clase, lo que provoca que no cumpla los principios SOLID, En este caso en el backend mezcla las funcionalidades de Login, Guaradar Actividad y Modificaciones, ademas de la conexion a la base de datos, en el frontend, desconozco bastante, no es mi fuerte pero esto deberia estar separado en componentes, en lo demas se encuentra correcto el nombre de variables.
 
 Enlace del Chat: https://gemini.google.com/share/0ae13c5a2ead
+
+Me equivoque al incico y le solicite un pagina de libros pero lo cambie.
